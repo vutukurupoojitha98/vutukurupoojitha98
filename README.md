@@ -20,7 +20,7 @@
 
 ```yaml
 name: Poojitha Vutukuru
-role: Software Engineer
+role: Senior Software Engineer
 current_company: SoFi, San Francisco
 experience: 5+ years
 focus:
